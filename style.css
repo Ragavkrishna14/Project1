@@ -1,0 +1,82 @@
+body{
+     background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  background-attachment: fixed;
+}
+
+
+
+nav{
+width: 98vw;
+height: 4vh;
+
+  display: flex;
+  justify-content:space-between; 
+  background: #f5f7ff;
+  padding: 18px 40px;
+  align-items: center;
+  color: #2d2e4a;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 10px;
+}
+nav h3 {
+  font-size: 18px;
+}
+
+nav h4 {
+  font-size: 14px;
+  color: #667eea;
+  cursor: pointer;
+}
+.main{
+  margin-top: 45px;
+  margin-left: 30%;
+  margin-right: 45%;
+  border: 1px solid;
+  border-radius: 15px;
+  /* background-image: linear-gradient(red,black); */
+  background-color: white;
+   box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+  
+  width :35vw;
+  height: 60vh;
+  text-align: center;
+}
+
+.star {
+  margin: 20px 0;
+}
+
+.star p {
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.star input {
+  display: none;
+}
+
+.star label {
+  font-size: 26px;
+  color: #ccc;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* hover fill */
+.star label:hover,
+.star label:hover ~ label {
+  color: gold;
+}
+
+/* selected fill */
+.star input:checked ~ label {
+  color: gold;
+}
+
+/* IMPORTANT: left-to-right fill */
+.star {
+  direction: rtl;
+}
+
